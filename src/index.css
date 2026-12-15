@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@import "./styles/variables.css";
+
+@theme {
+  --color-navy-50: #eef2f9;
+  --color-navy-100: #d5dfef;
+  --color-navy-200: #abbfdf;
+  --color-navy-300: #7b9acb;
+  --color-navy-400: #4f76b5;
+  --color-navy-500: #2f57a0;
+  --color-navy-600: #1e3f82;
+  --color-navy-700: #172f63;
+  --color-navy-800: #0f1f42;
+  --color-navy-900: #081228;
+  --color-navy-950: #040a16;
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: var(--color-navy-900);
+    background-color: var(--color-surface-muted);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-navy-500);
+    outline-offset: 2px;
+  }
+}
+
+/* Header scroll elevation (CyberTech reference signature) */
+.nav-scrolled {
+  backdrop-filter: blur(12px);
+  background-color: rgba(8, 18, 40, 0.96);
+  box-shadow: 0 2px 24px rgba(0, 0, 0, 0.35);
+}
+
+/* Primary navigation hover underline */
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: var(--color-navy-400);
+  transition: width 220ms var(--ease-out-expo);
+}
+
+.nav-link:hover::after,
+.nav-link-active::after {
+  width: 100%;
+}
+
+/* Architectural card lift on hover */
+.card-lift {
+  transition: transform 200ms var(--ease-out-expo), box-shadow 200ms var(--ease-out-expo),
+    border-color 200ms var(--ease-out-expo);
+}
+
+.card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+/* Subtle architectural pattern textures from CyberTech reference */
+.bg-dots {
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='12' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='6' cy='6' r='1.1' fill='%234f76b5' fill-opacity='0.22'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+.bg-dashes {
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 20 C10 10, 30 30, 40 20' stroke='%234f76b5' stroke-opacity='0.18' stroke-width='1' fill='none' stroke-dasharray='4 3'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card-lift,
+  .nav-link::after {
+    transition: none;
+  }
+
+  .card-lift:hover {
+    transform: none;
+  }
+}

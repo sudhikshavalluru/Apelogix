@@ -1,0 +1,6 @@
+{
+  "name": "ApeLogix — GRC & Cybersecurity Consulting",
+  "description": "Apelogix Solutions provides institutional-grade GRC solutions, ISO audits, Ethical AI consulting, Data Protection, vCISO advisory, and IT Project Strategy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,30 @@
+:root {
+  /* Institutional Navy Palette (CyberTech Reference System) */
+  --color-navy-50: #eef2f9;
+  --color-navy-100: #d5dfef;
+  --color-navy-200: #abbfdf;
+  --color-navy-300: #7b9acb;
+  --color-navy-400: #4f76b5;
+  --color-navy-500: #2f57a0;
+  --color-navy-600: #1e3f82;
+  --color-navy-700: #172f63;
+  --color-navy-800: #0f1f42;
+  --color-navy-900: #081228;
+  --color-navy-950: #040a16;
+
+  /* Neutral Surfaces */
+  --color-surface-canvas: #ffffff;
+  --color-surface-muted: #f8fafc;
+  --color-border-subtle: #e2e8f0;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Motion Tokens */
+  --header-height: 4rem;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-card-hover: 0 16px 48px rgba(8, 18, 40, 0.14);
+}
