@@ -29,10 +29,12 @@ export function Hero() {
             className="max-w-3xl"
           >
             <div className="flex items-center gap-3 mb-6">
-              <span aria-hidden="true" className="h-px w-8 bg-navy-600 shrink-0" />
-              <span className="text-sm font-semibold text-navy-700 tracking-wide">
-                Governance, Risk &amp; Compliance Advisory
-              </span>
+              <div className="inline-flex items-center gap-2 border border-emerald-400 bg-emerald-50 px-4 py-1.5">
+                <svg className="w-4 h-4 text-emerald-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span className="text-xs font-semibold text-emerald-700 tracking-widest uppercase">
+                  Enterprise Cybersecurity &amp; GRC Consulting &middot; Est. 2018.
+                </span>
+              </div>
             </div>
 
             <h1 className="font-display text-[clamp(2.25rem,4.2vw,3.75rem)] font-bold text-navy-900 leading-[1.12] tracking-tight mb-6">
@@ -69,12 +71,9 @@ export function Hero() {
                 key={pillar.title}
                 className="border-t border-navy-800 pt-4 sm:border-t-0 sm:pt-0"
               >
-                <div className="font-display text-lg font-bold text-white mb-1">
+                <div className="font-display text-lg font-bold text-white">
                   {pillar.title}
                 </div>
-                <p className="text-navy-200 text-xs leading-relaxed">
-                  {pillar.subtitle}
-                </p>
               </div>
             ))}
           </div>

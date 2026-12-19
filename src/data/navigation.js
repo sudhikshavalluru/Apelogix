@@ -1,8 +1,9 @@
 export const NAV_ITEMS = [
   { label: 'Home', path: '/' },
-  { label: 'About Us', path: '/about' },
   { label: 'Services', path: '/services' },
-  { label: 'Contact Us', path: '/contact' },
+  { label: 'Compliance', path: '/compliance' },
+  { label: 'Industries', path: '/industries' },
+  { label: 'About', path: '/about' },
 ];
 
 export const COMPANY_CONTACT = {

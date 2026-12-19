@@ -1,10 +1,10 @@
 export const HERO_PILLARS = [
   {
-    title: '6 Core Practices',
+    title: 'Six Core Practices',
     subtitle: 'GRC, ISO, Ethical AI, Privacy, vCISO & IT Strategy',
   },
   {
-    title: 'Global ISO Standards',
+    title: 'Globally Accredited Standards',
     subtitle: 'ISO/IEC 27001, 9001, 20000 & 42001 Alignment',
   },
   {

@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { Menu, X } from 'lucide-react';
+import { Menu, Phone, X } from 'lucide-react';
 import { COMPANY_CONTACT, NAV_ITEMS } from '../../data/navigation.js';
-import { VISUAL_ASSETS } from '../../data/company.js';
 import { Button } from '../common/Button.jsx';
 
 export function Navbar() {
@@ -48,18 +47,11 @@ export function Navbar() {
           {/* Brand Mark */}
           <Link
             to="/"
-            className="flex items-center gap-3 whitespace-nowrap shrink-0 focus-visible:outline-white"
+            className="flex items-center whitespace-nowrap shrink-0 focus-visible:outline-white"
             aria-label={`${COMPANY_CONTACT.brandName} — Home`}
           >
-            <span className="bg-white px-2 py-1 flex items-center justify-center shrink-0">
-              <img
-                src={VISUAL_ASSETS.logo}
-                alt={COMPANY_CONTACT.brandName}
-                className="h-8 w-auto object-contain"
-              />
-            </span>
-            <span className="font-display text-lg font-bold tracking-tight text-white">
-              {COMPANY_CONTACT.brandName}
+            <span className="font-display text-xl font-bold tracking-tight">
+              <span className="text-navy-400">Ape</span><span className="text-white">Logix</span>
             </span>
           </Link>
 
@@ -86,15 +78,23 @@ export function Navbar() {
             ))}
           </nav>
 
-          {/* Primary CTA & Mobile Toggle */}
+          {/* Phone + Book Consultation & Mobile Toggle */}
           <div className="flex items-center gap-3 shrink-0">
+            <a
+              href={COMPANY_CONTACT.phones[0].href}
+              className="hidden lg:flex items-center gap-2 text-white/80 hover:text-white text-sm font-medium transition-colors whitespace-nowrap"
+            >
+              <Phone className="w-4 h-4" aria-hidden="true" />
+              {COMPANY_CONTACT.phones[0].value}
+            </a>
+
             <Button
               to="/contact"
               variant="light"
               size="sm"
               className="hidden md:inline-flex"
             >
-              Get in Touch
+              Book Consultation
             </Button>
 
             <button
@@ -144,7 +144,7 @@ export function Navbar() {
 
             <div className="pt-4 mt-3 border-t border-navy-800">
               <Button to="/contact" variant="light" size="md" className="w-full">
-                Get in Touch
+                Book Consultation
               </Button>
             </div>
           </nav>
